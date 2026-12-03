@@ -1,5 +1,5 @@
 {
-  "version": "0.4.63",
-  "url": "https://github.com/Lavder-Enterprise/lavderts-releases/releases/download/v0.4.63/LavderTS-0.4.63-arm64.zip",
-  "notes": "New command /russa: a photo with a rarity, like /monkey."
+  "version": "0.4.64",
+  "url": "https://github.com/Lavder-Enterprise/lavderts-releases/releases/download/v0.4.64/LavderTS-0.4.64-arm64.zip",
+  "notes": "/russa: 18 more photos, all rare or rarer."
 }
