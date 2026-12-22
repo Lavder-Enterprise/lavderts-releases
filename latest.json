@@ -1,5 +1,5 @@
 {
-  "version": "0.4.65",
-  "url": "https://github.com/Lavder-Enterprise/lavderts-releases/releases/download/v0.4.65/LavderTS-0.4.65-arm64.zip",
-  "notes": "Stability: no crash on a full disk, endless reconnect, crash reports with consent."
+  "version": "0.5.0",
+  "url": "https://github.com/Lavder-Enterprise/lavderts-releases/releases/download/v0.5.0/LavderTS-0.5.0-arm64.zip",
+  "notes": "LavderTS ridisegnata da capo: tre colonne, le persone sotto ogni canale, tema chiaro e scuro. Server aperti e Disconnetti ora sono nel menu con il nome del server, in alto a sinistra."
 }
