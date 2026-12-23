@@ -1,5 +1,5 @@
 {
-  "version": "0.5.0",
-  "url": "https://github.com/Lavder-Enterprise/lavderts-releases/releases/download/v0.5.0/LavderTS-0.5.0-arm64.zip",
-  "notes": "LavderTS ridisegnata da capo: tre colonne, le persone sotto ogni canale, tema chiaro e scuro. Server aperti e Disconnetti ora sono nel menu con il nome del server, in alto a sinistra."
+  "version": "0.5.1",
+  "url": "https://github.com/Lavder-Enterprise/lavderts-releases/releases/download/v0.5.1/LavderTS-0.5.1-arm64.zip",
+  "notes": "Le correzioni dopo la prima prova: stati di nuovo colorati e scelti con un clic, dettagli del canale aperti, messaggi a fumetti con i tuoi a destra, menu e avvisi disegnati dall'app, ping in alto, sagome d'attesa e cambi di schermata senza sovrapposizioni."
 }
